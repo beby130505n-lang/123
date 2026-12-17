@@ -1,0 +1,409 @@
+.navbar {
+background-color: #181b22!important;
+
+}
+.navbar a {
+color: gray;
+}
+
+.nav-link.active {
+color: white;
+
+}
+.navbar a:hover {
+color: white;
+}
+
+.carousel-item img {
+    height: 700px;
+	object-fit: cover;
+}
+.jumbotron {
+    padding: 2rem 1rem;;
+
+}
+.jumbotron img {
+    max-height: 300px; /* Ограничиваем высоту картинок в джамботроне */
+    width: auto; /* Ширина подстроится автоматически */
+}
+
+
+footer .container div {
+
+padding-left: 30px;
+padding-top: 10px;
+	height: 90px;
+	background-color:    #e9ecef;
+
+}
+body {
+    background-color: #e9ecef;
+}
+
+main, .jumbotron, footer {
+    background-color: white;
+}
+.resume-photo {
+    width: 260px;
+    height: 260px;
+    object-fit: cover;
+    border: 4px solid #dee2e6;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.site-navbar {
+    background: linear-gradient(90deg, #1e2a44 0%, #2d4168 100%) !important;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+    border-bottom: 2px solid #4a6fa5;
+}
+
+.site-navbar .nav-link {
+    color: rgba(255, 255, 255, 0.75) !important;
+}
+
+.site-navbar .nav-link:hover {
+    color: #ffffff !important;
+}
+
+.site-navbar .nav-link.active {
+    color: #ffd166 !important;
+}
+.status-badge {
+    display: inline-block;
+    background: #e8f5e9;
+    color: #2e7d32;
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 5px 14px;
+    border-radius: 50px;
+    margin-top: 20px;
+    margin-bottom: 14px;
+}
+.photo-frame {
+    border: 4px solid #ffffff;
+    box-shadow: 0 0 0 4px #2d4168, 0 8px 24px rgba(30, 42, 68, 0.15);
+}
+/* ===== КАЧЕСТВА ===== */
+.qualities-section {
+    padding: 45px 0 20px;
+}
+
+.quality-card {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 26px 22px;
+    height: 100%;
+    box-shadow: 0 4px 18px rgba(30, 42, 68, 0.07);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.quality-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 26px rgba(30, 42, 68, 0.12);
+}
+
+.quality-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #2d4168, #4a6fa5);
+    color: #ffd166;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    margin-bottom: 14px;
+}
+
+.quality-card h5 {
+    font-weight: 700;
+    color: #1e2a44;
+    margin-bottom: 8px;
+}
+
+.quality-card p {
+    color: #6c7a89;
+    font-size: 0.95rem;
+    margin: 0;
+}
+/* ===== РАЗДЕЛЫ САЙТА ===== */
+.section-card {
+    display: block;
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 30px 22px;
+    text-align: center;
+    text-decoration: none !important;
+    color: #2c3e50;
+    height: 100%;
+    border: 2px solid transparent;
+    box-shadow: 0 4px 18px rgba(30, 42, 68, 0.07);
+    transition: all 0.25s ease;
+}
+
+.section-card:hover {
+    transform: translateY(-5px);
+    border-color: #4a6fa5;
+    box-shadow: 0 10px 26px rgba(30, 42, 68, 0.12);
+}
+
+.section-card-active {
+    border-color: #2d4168;
+    background: #f4f7fb;
+}
+
+.section-icon {
+    font-size: 1.8rem;
+    color: #2d4168;
+    margin-bottom: 12px;
+    display: block;
+}
+
+.section-card h5 {
+    font-weight: 700;
+    color: #1e2a44;
+    margin-bottom: 4px;
+}
+
+.section-card p {
+    color: #6c7a89;
+    font-size: 0.9rem;
+    margin: 0;
+}
+/* ===== ПОДВАЛ ===== */
+.site-footer {
+    background: #1e2a44;
+    color: rgba(255, 255, 255, 0.7);
+    padding: 22px 0;
+    font-size: 0.9rem;
+    border-top: 2px solid #4a6fa5;
+}
+
+.footer-mail {
+    color: rgba(255, 255, 255, 0.85);
+    text-decoration: none;
+}
+
+.footer-mail:hover {
+    color: #ffd166;
+    text-decoration: none;
+}
+/* ===== НАВЫКИ ===== */
+.skills-section {
+    padding: 30px 0 40px;
+}
+
+.section-title {
+    text-align: center;
+    font-weight: 700;
+    color: #1e2a44;
+    margin-bottom: 36px;
+}
+
+.skill-item {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 18px 20px;
+    box-shadow: 0 4px 14px rgba(30, 42, 68, 0.06);
+    font-size: 0.95rem;
+    color: #2c3e50;
+}
+
+.skill-item .progress {
+    height: 8px;
+    border-radius: 50px;
+    background: #e9edf2;
+    margin-top: 8px;
+}
+
+.skill-item .progress-bar {
+    background: linear-gradient(90deg, #2d4168, #4a6fa5);
+    border-radius: 50px;
+}
+/* Мягкий фон для верхнего блока */
+main > .container:first-of-type {
+    position: relative;
+}
+hr {
+    border-top: 3px solid #e9edf2;
+}
+/* ===== ВТОРАЯ СТРАНИЦА: ДОСТИЖЕНИЯ ===== */
+.page-title {
+    font-weight: 700;
+    color: #1e2a44;
+    margin-bottom: 8px;
+}
+
+.page-subtitle {
+    color: #6c7a89;
+    font-size: 1.05rem;
+    margin-bottom: 36px;
+}
+
+.achievement-card {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 26px 22px;
+    height: 100%;
+    box-shadow: 0 4px 18px rgba(30, 42, 68, 0.07);
+    border-left: 4px solid #2d4168;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.achievement-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 26px rgba(30, 42, 68, 0.12);
+}
+
+.achievement-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #2d4168, #4a6fa5);
+    color: #ffd166;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    margin-bottom: 14px;
+}
+
+.achievement-card h5 {
+    font-weight: 700;
+    color: #1e2a44;
+    margin-bottom: 8px;
+}
+
+.achievement-card p {
+    color: #4a5568;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin: 0;
+}
+/* ===== ТРЕТЬЯ СТРАНИЦА: ПРОФЕССИЯ ===== */
+.vision-block {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 28px 26px;
+    box-shadow: 0 4px 18px rgba(30, 42, 68, 0.07);
+    border-left: 4px solid #2d4168;
+}
+
+.vision-block h3 {
+    font-weight: 700;
+    color: #1e2a44;
+    margin-bottom: 14px;
+}
+
+.vision-block p {
+    color: #4a5568;
+    line-height: 1.7;
+    margin: 0;
+}
+/* ===== ТРЕТЬЯ СТРАНИЦА: ЭТАПЫ ===== */
+.step-card {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 22px 20px;
+    height: 100%;
+    box-shadow: 0 4px 18px rgba(30, 42, 68, 0.07);
+    position: relative;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.step-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 26px rgba(30, 42, 68, 0.12);
+}
+
+.step-number {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #2d4168;
+    line-height: 1;
+    margin-bottom: 10px;
+}
+
+.step-card h5 {
+    font-weight: 700;
+    color: #1e2a44;
+    margin-bottom: 8px;
+}
+
+.step-card p {
+    color: #6c7a89;
+    font-size: 0.92rem;
+    line-height: 1.55;
+    margin: 0;
+}
+
+/* ===== ЦИТАТА ===== */
+.vision-quote {
+    position: relative;
+    background: #f4f7fb;
+    border-left: 4px solid #2d4168;
+    border-radius: 14px;
+    padding: 30px 30px 26px 40px;
+}
+
+.quote-mark {
+    position: absolute;
+    top: 10px;
+    left: 12px;
+    font-size: 4.5rem;
+    line-height: 1;
+    color: #4a6fa5;
+    font-family: Georgia, serif;
+}
+
+.vision-quote p {
+    color: #2c3e50;
+    line-height: 1.7;
+    margin: 0 0 12px;
+}
+
+.quote-sign {
+    color: #6c7a89;
+    font-style: italic;
+    font-size: 0.95rem;
+}
+.quote-mark {
+    opacity: 0.5;
+}
+/* ===== ПЛАВНОЕ ПОЯВЛЕНИЕ ===== */
+.reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+html {
+    scroll-behavior: smooth;
+}
+.to-top {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: #2d4168;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.to-top:hover {
+    background: #4a6fa5;
+    transform: translateY(-3px);
+    text-decoration: none;
+    color: #ffffff;
+}
+
